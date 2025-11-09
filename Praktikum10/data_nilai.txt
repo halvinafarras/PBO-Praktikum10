@@ -1,0 +1,16 @@
+Nama Mahasiswa : Ihsan Fauzi Akbar
+Nilai Tugas    : 90
+Nilai UTS      : 95
+Nilai UAS      : 86
+Nilai Rata-rata: 90.33
+Grade          : A
+Hasil          : LULUS
+=====================================
+Nama Mahasiswa : 
+Nilai Tugas    : 
+Nilai UTS      : 
+Nilai UAS      : 
+Nilai Rata-rata: 
+Grade          : 
+Hasil          : 
+=====================================
